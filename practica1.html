@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mi primer ejercicio</title>
+</head>
+<body>
+    <header>
+        <h1 id="titulo">Renzo Cano Cosme</h1>
+            <p>Soy un estudiante de informatica aprendiendo a usar html por primera vez para poder realizar sus trabajos.</p>
+        <p> HTML es el lenguaje el cual puedo crear las estructuras de las paginas web. <br>
+         Puedo escribir texto, puedo poner titulos, puedo poner imagenes incluso puedo poner inputs,<br>
+         pero lo unico que no puedo hacer todavia es ponerle estilos, colores, movimientos o adornos <br>
+         en general, porque eso forma parte del lenguaje de css</p>
+        <nav>
+            <a href="#hobbies">Hobbies</a> <br>
+            <a href="#imagen">Imagen de kratos</a> <br>
+            <a href="#tabla">Tabla de hobbies</a> <br>
+            <a href="#formulario">Formulario</a>
+        </nav>
+    </header>
+    <section>
+        <h2 id="hobbies">Mis Hobbies</h2>
+        <p>Mis hobbies son:</p>
+        <ul>
+            <li>Me gusta jugar videojuegos.</li>
+            <li>De vez en cuando toco la guitarra.</li>
+            <li>Hago trading pero eso no es un hobbie realmente, me quiero dedicar a ello.</li>
+            <li>Me gusta mucho entrenar e ir al gimnasio aunque ahora no puedo porque no estoy muy bien de salud.</li>
+        </ul>
+    </section>
+    <section>
+        <img id="imagen" src="imagenes/kratos.png" alt="Kratos, personaje de la saga God of War"/>
+        <p>Esta es una imagen de un personaje de videojuegos que me gusta mucho, es mi saga de juegos favorita.</p>
+        <p>Se llama Kratos, un guerrero espartano que se convirtio en Dios de la guerra luego de derrotar a Ares el antiguo Dios de la guerra.</p>
+    </section>
+    <section>
+        <h2 id="tabla">Tabla de hobbies</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Hobbies</th>
+                    <th>Veces a la semana</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Tocar la guitarra</td>
+                    <td>2 veces a la semana</td>
+                </tr>
+                <tr>
+                    <td>Ir al gimnasio</td>
+                    <td>3 veces a la semana</td>
+                </tr>
+                <tr>
+                    <td>Jugar videojuegos</td>
+                    <td>4 o 5 veces a la semana</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <section>
+        <h2 id="formulario">Formulario</h2>
+        <form action="/formulario" method="get">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" type="text" name="nombre" placeholder="Ingresa un nombre" required/> <br>
+            <label for="email">Email</label>
+            <input id="email" type="email" name="email" placeholder="Ingresa tu email" required/> <br>
+            <label for="comentario">Mensaje</label> <br>
+            <textarea maxlength="200" cols="50" rows="5" id="comentario" placeholder="Ingresa un comentario" name="comentario"></textarea> <br>
+            <label for="conocido">Como me conociste:</label>
+            <select id="conocido" name="conocido">
+                <option value="" disabled selected>Elige una opcion</option>
+                <option value="redes">Redes sociales</option>
+                <option value="recomendacion">Recomendacion</option>
+                <option value="repositorio">Por mi repositorio</option>
+            </select> <br>
+            <fieldset>
+                <legend>Te gustan los videojuegos?</legend>
+                <label for="si">Si</label>
+                <input type="radio" id="si" name="pregunta1" value="si"/>
+                <label for="no">No</label>
+                <input type="radio" id="no" name="pregunta1" value="no"/>
+            </fieldset>
+            <label for="notificaciones">Acepto recibir notificaciones</label>
+            <input id="notificaciones" type="checkbox" name="notificaciones" checked/> <br>
+            <button type="submit">Enviar</button> <br>
+        </form>
+    </section>
+    <footer>
+        <a target="_blank" href="https://www.youtube.com/watch?v=MJkdaVFHrto&list=PLSnadb41DsdKxcWm4wFElbfM6aUhwHjzL">Link del curso que realice</a> <br>
+        <a href="#titulo">Ir al comienzo</a>
+    </footer>
+</body>
+</html>

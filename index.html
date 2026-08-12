@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mi primera web</title>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <table style="width: 500px;">
+        <thead>
+            <tr>
+                <th>Producto</th>
+                <th>Precio</th>
+                <!--th son las columnas-->
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Hola beats</td>
+                <td>un sol</td>
+                <!--td son las celdas-->
+            </tr>
+            <tr>
+                <td>adios beats</td>
+                <td>dos so</td>
+                <!--td son las celdas-->
+            </tr>
+        </tbody>
+        <tfoot>
+            <td></td>
+            <td>Total: tres soles (son muchos soles)</td>
+        </tfoot>
+    </table>
+    <hr>
+    <!--ul es lista no ordenada-->
+    <ul>
+        <li>elemento 1</li>
+        <li>elemento 2</li>
+        <li>elemento 3</li>
+        <li>elemento 4</li>
+    </ul>
+    <!--ol es lista ordenada-->
+    <ol>
+        <li value="50">elemento 1</li>
+        <li>elemento 2</li>
+        <li>elemento 3</li>
+        <li>elemento 4</li>
+        <li>
+            <ol>
+                <li style="list-style-type: lower-roman;">subelemento 1</li>
+                <li style="list-style-type: lower-roman;">subelemento 2</li>
+                <li style="list-style-type: lower-roman;">subelemento 3</li>
+            </ol>
+        </li>
+    </ol>
+    <hr>
+    <form action="/formulario" method="get"> 
+        <label for="nombre">Nombre</label>
+        <input value="renzo" type="text" id="nombre" name="nombre" placeholder="Ingresa un nombre"/>
+        <!-- existen muchos tipos de input type="email"(para correos) type="password"(te tapa el texto) type="radio"(convierte en un boton)
+          type="checkbox"(cajita seleccionable) type="file"(subir o escoger archivos) -->
+          <br>
+        <label for="apellido">Apellido</label>
+        <input value="cano" type="text" id="apellido" name="apellido" placeholder="Ingresa un apellido"/>
+        <!-- value="" indica un valor por defecto
+         name="" indicas un nombre al valor de input
+         id="" indicas  un  nombre al input
+         placeholder="" es un texto dentro que sirve de guia para-->
+        <br>
+        <label for="comentario">Comentario</label><br>
+        <textarea cols="50" rows="10" id="comentario" placeholder="ingresa un comentario" name="comentario">este es un valor por defecto</textarea>
+        <br>
+        <button type="submit">Enviar</button>
+        <!--tipos de botones 
+        type="button" se aplica un comportamiento especifico con javascript
+        type="reset" resetea el campo y lo limpia
+        type="submit" envia el formulario a la ruta indicada en action y el metodo-->
+    </form>
+    <h1>Mi primer heading</h1>
+    <h2>Mi segundo heading</h2>
+    <h3>Mi tercer heading</h3>
+    <h4>Mi cuarto heading</h4>
+    <h5>Mi quinto heading</h5>
+    <h6>Mi sexto heading</h6>
+    <p>Este es un parrafo.</p>
+    <p>Este es un segundo parrafo.</p>
+    <hr>
+    <h2>Este es un heading</h2>
+    <p> Parrafo despues del heading un poco <span style = "color: blue"> mas largo</span> 
+        <br> para poder hacer este ejemplo
+    </p>
+    <!-- este texto es un comentario que no aparece en la pagina web -->
+     <a target="_blank" href = "https://www.google.com">Ir a google</a><br>
+     <img src="imagenes/playstation5.png" height="600" width="925"/>
+     
+</body>
+</html>
